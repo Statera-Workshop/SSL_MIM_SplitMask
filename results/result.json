@@ -1,0 +1,17 @@
+{
+ "name": "sslb_splitmask",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.8267,
+ "chance": 0.5374,
+ "first10_loss": 4.18128,
+ "last10_loss": 1.34165,
+ "gpu_h": 0.031,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:25",
+ "notes": "SplitMask (El-Nouby et al. 2021): patches split into two random disjoint halves; each half alone through the encoder; a shared decoder predicts the other half's normalised pixels; InfoNCE (T 0.2) between the two halves' pooled features; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
